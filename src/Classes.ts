@@ -1,8 +1,21 @@
-/*
-Реализуйте класс Counter:
-- Значение счётчика хранится в поле counter: number. Значение поля по умолчанию: 0
-- В конструктор можно передать параметр start: number - начальное значение счётчика.
-- Класс должен иметь метод increment, который увеличивает counter на 1 и возвращает результат
-- Класс должен иметь метод decrement, который уменьшает counter на 1 и возвращает результат
- */
-export class Counter {}
+export class Counter {
+    // Поле счетчика типа number, по умолчанию 0
+    counter: number;
+
+    // Конструктор принимает начальное значение (по умолчанию 0)
+    constructor(start: number = 0) {
+        this.counter = start;
+    }
+
+    // Увеличивает на 1 и возвращает результат
+    increment(): number {
+        this.counter += 1;
+        return this.counter;
+    }
+
+    // Уменьшает на 1 и возвращает результат
+    decrement(): number {
+        this.counter -= 1;
+        return this.counter;
+    }
+}
